@@ -1,0 +1,131 @@
+{
+  "control": {
+    "file": "NowInAndroid-jvm-control.apk",
+    "apk_bytes": 1922691,
+    "sha256": "3c004073ae86d3d1d03099913e89d0977387f60fb6ce771472754fe0ed42721b",
+    "classes.dex": {
+      "bytes": 3002464,
+      "sha256": "cd957349768df068bc2d657940fe28eda5e70d590213b5a1ef1dbf463b3d1d47"
+    }
+  },
+  "worker": {
+    "file": "NowInAndroid-native-arm64-optimized.apk",
+    "apk_bytes": 34459101,
+    "sha256": "08a736b54951776b95affaccec0a5df95141e4b729e87cd1a1bff8e79cd8881b",
+    "classes.dex": {
+      "bytes": 19248,
+      "sha256": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "libnia.so": {
+      "bytes": 34313448,
+      "sha256": "8831599b1e3f9aee824df807458aa9c7598fbfd9a9b0840f2a5fd4a2b6d5b04d",
+      "sections": {
+        ".text": 17371324,
+        ".rodata": 10349800,
+        ".data.rel.ro": 3819856,
+        ".eh_frame": 1662028,
+        ".rela.dyn": 620935
+      }
+    }
+  },
+  "compact": {
+    "file": "NowInAndroid-native-arm64-compact.apk",
+    "apk_bytes": 27090077,
+    "sha256": "3e81ef9e6d9e1b596fe3627fc2981b503f49fe30d8d24b6dbb51f2128b844366",
+    "classes.dex": {
+      "bytes": 19248,
+      "sha256": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "libnia.so": {
+      "bytes": 26944424,
+      "sha256": "48d5a1c968a011db8a21ce4f925a0b9de8ecd1001fca8f14396acdf9ab34ec7e",
+      "sections": {
+        ".text": 17378484,
+        ".rodata": 2971640,
+        ".data.rel.ro": 3820832,
+        ".eh_frame": 1662504,
+        ".rela.dyn": 621093
+      }
+    },
+    "universal": {
+      "apk_bytes": 114707341,
+      "sha256": "9354ac82f202911b6af9bc105739e926af05d041889830c0c0c080dcff15b910",
+      "libraries_sha256": {
+        "arm64-v8a": "48d5a1c968a011db8a21ce4f925a0b9de8ecd1001fca8f14396acdf9ab34ec7e",
+        "armeabi-v7a": "51d626e4378c0aff118be62fda65b308b1b5a00322b3853369e0cd4d7ce8dc88",
+        "x86": "38159fad21f6f7db63ac62c60cba2b9f813bcb10b4b682a2ad49ad4ad8a0c9b4",
+        "x86_64": "da7d4efa8fceb33f68872db1201277a557ada008e7f6bca7f41deb376aa2190d"
+      }
+    }
+  },
+  "small": {
+    "file": "NowInAndroid-native-arm64-small.apk",
+    "apk_bytes": 24122205,
+    "sha256": "db8e88bf499c92a11d22f6c902d8ea2e99bd1280ec55a5433be411e6afd37f29",
+    "classes.dex": {
+      "bytes": 19248,
+      "sha256": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "libnia.so": {
+      "bytes": 23976552,
+      "sha256": "e41f23956d4e425e9e551b853351af66c3d239f851be9d5d00b625a45f9cbde1",
+      "sections": {
+        ".text": 14948836,
+        ".rodata": 2968712,
+        ".data.rel.ro": 3258176,
+        ".eh_frame": 1696800,
+        ".rela.dyn": 607330
+      }
+    }
+  },
+  "vulkan": {
+    "file": "NowInAndroid-native-arm64-vulkan.apk",
+    "apk_bytes": 27548389,
+    "sha256": "3a05fe1554e720677f4ed445a94301a6a757d4897356f8df5514062cae86273f",
+    "classes.dex": {
+      "bytes": 19248,
+      "sha256": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "libnia.so": {
+      "bytes": 27402736,
+      "sha256": "a91063c8f7a5db3844268350498dd6aa94ac7a4ddcad1ec9ac0b24fcb607287a",
+      "sections": {
+        ".text": 17741780,
+        ".rodata": 2989336,
+        ".data.rel.ro": 3831392,
+        ".eh_frame": 1716660,
+        ".rela.dyn": 623767
+      }
+    },
+    "universal": {
+      "apk_bytes": 116481037,
+      "sha256": "ef2b1eaebe760f5e6c96ff3eea053d3bfad39f50f6cf31381fb2f2f0b01b4932",
+      "libraries_sha256": {
+        "arm64-v8a": "a91063c8f7a5db3844268350498dd6aa94ac7a4ddcad1ec9ac0b24fcb607287a",
+        "armeabi-v7a": "e5eca12eebe37f0f2d2773512e8da40e9f09cbc8dcea75b694848eab648993b1",
+        "x86": "9b3fb6bd39f796be1aca45b1674206ea50f625264d4806dad3903053c1012b69",
+        "x86_64": "dbe0a48945b897789abf84e7d12854882c8284b20e8d5d417bb5fc92a36c6edb"
+      }
+    }
+  },
+  "raster": {
+    "file": "NowInAndroid-native-arm64-compact-raster.apk",
+    "apk_bytes": 27090081,
+    "sha256": "e1a6fddc2736663c10f3d0c785abc2c830d92066cbd1f12761ea4add84fbafff",
+    "classes.dex": {
+      "bytes": 19248,
+      "sha256": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "libnia.so": {
+      "bytes": 26944424,
+      "sha256": "48d5a1c968a011db8a21ce4f925a0b9de8ecd1001fca8f14396acdf9ab34ec7e",
+      "sections": {
+        ".text": 17378484,
+        ".rodata": 2971640,
+        ".data.rel.ro": 3820832,
+        ".eh_frame": 1662504,
+        ".rela.dyn": 621093
+      }
+    }
+  }
+}

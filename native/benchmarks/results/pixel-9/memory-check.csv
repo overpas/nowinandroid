@@ -1,0 +1,5 @@
+app,total_pss_kib,graphics_pss_kib,non_graphics_pss_kib
+stock,185972,90128,95844
+control,123572,76672,46900
+native,161499,71932,89567
+raster,77888,5216,72672

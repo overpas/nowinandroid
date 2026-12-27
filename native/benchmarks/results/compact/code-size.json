@@ -1,0 +1,38 @@
+{
+  "compact": {
+    "apk_sha256": "3e81ef9e6d9e1b596fe3627fc2981b503f49fe30d8d24b6dbb51f2128b844366",
+    "text_sha256": "1624b981013974d0f67d013f309f2cbe114ff56f7a26fbb58045db83048278e6",
+    "text_bytes": 17378484,
+    "by_symbol_bytes": {
+      "compose_kfun": 7725360,
+      "nia_kfun": 702236,
+      "other_kfun": 1945020,
+      "other_symbols": 6874296,
+      "unattributed": 131572
+    }
+  },
+  "small": {
+    "apk_sha256": "db8e88bf499c92a11d22f6c902d8ea2e99bd1280ec55a5433be411e6afd37f29",
+    "text_sha256": "2df0255ebe818224111cd0ae5562daa7993706c18e41eb0365b3b2e987a2cb1b",
+    "text_bytes": 14948836,
+    "by_symbol_bytes": {
+      "compose_kfun": 5881440,
+      "nia_kfun": 563996,
+      "other_kfun": 1522184,
+      "other_symbols": 6839632,
+      "unattributed": 141584
+    }
+  },
+  "vulkan": {
+    "apk_sha256": "3a05fe1554e720677f4ed445a94301a6a757d4897356f8df5514062cae86273f",
+    "text_sha256": "b090b93ad75fcd68fb1a55a545455e03e3c96a68829cd856c01bf1dec2cde8ad",
+    "text_bytes": 17741780,
+    "by_symbol_bytes": {
+      "compose_kfun": 7725360,
+      "nia_kfun": 702236,
+      "other_kfun": 1950376,
+      "other_symbols": 7232196,
+      "unattributed": 131612
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "launch-compact-1": {
+    "renderer": "worker",
+    "first_sections": {
+      "Skiko:initEGL": {
+        "start_ms": 38.01,
+        "duration_ms": 20.972,
+        "on_ui_thread": false
+      },
+      "ComposeNative:fonts": {
+        "start_ms": 38.365,
+        "duration_ms": 19.911,
+        "on_ui_thread": false
+      },
+      "Skiko:attachEGL": {
+        "start_ms": 87.849,
+        "duration_ms": 2.579,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 88.401,
+        "duration_ms": 27.056,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 88.415,
+        "duration_ms": 0.237,
+        "on_ui_thread": true
+      },
+      "ComposeNative:scene": {
+        "start_ms": 88.682,
+        "duration_ms": 25.103,
+        "on_ui_thread": true
+      },
+      "Skiko:replay": {
+        "start_ms": 115.686,
+        "duration_ms": 5.764,
+        "on_ui_thread": false
+      },
+      "Skiko:submit": {
+        "start_ms": 121.461,
+        "duration_ms": 15.191,
+        "on_ui_thread": false
+      },
+      "eglSwapBuffers": {
+        "start_ms": 136.655,
+        "duration_ms": 0.665,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 136.936,
+        "duration_ms": 0.38,
+        "on_ui_thread": false
+      }
+    },
+    "egl_and_fonts_overlap_ms": 19.911,
+    "attach_and_record_overlap_ms": 2.027
+  },
+  "launch-compact-2": {
+    "renderer": "worker",
+    "first_sections": {
+      "Skiko:initEGL": {
+        "start_ms": 41.467,
+        "duration_ms": 15.38,
+        "on_ui_thread": false
+      },
+      "ComposeNative:fonts": {
+        "start_ms": 41.803,
+        "duration_ms": 19.17,
+        "on_ui_thread": false
+      },
+      "Skiko:attachEGL": {
+        "start_ms": 85.369,
+        "duration_ms": 2.625,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 85.999,
+        "duration_ms": 26.646,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 86.013,
+        "duration_ms": 0.249,
+        "on_ui_thread": true
+      },
+      "ComposeNative:scene": {
+        "start_ms": 86.292,
+        "duration_ms": 24.483,
+        "on_ui_thread": true
+      },
+      "Skiko:replay": {
+        "start_ms": 112.957,
+        "duration_ms": 5.273,
+        "on_ui_thread": false
+      },
+      "Skiko:submit": {
+        "start_ms": 118.241,
+        "duration_ms": 14.819,
+        "on_ui_thread": false
+      },
+      "eglSwapBuffers": {
+        "start_ms": 133.062,
+        "duration_ms": 0.681,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 133.357,
+        "duration_ms": 0.383,
+        "on_ui_thread": false
+      }
+    },
+    "egl_and_fonts_overlap_ms": 15.044,
+    "attach_and_record_overlap_ms": 1.995
+  },
+  "launch-compact-3": {
+    "renderer": "worker",
+    "first_sections": {
+      "Skiko:initEGL": {
+        "start_ms": 29.824,
+        "duration_ms": 17.184,
+        "on_ui_thread": false
+      },
+      "ComposeNative:fonts": {
+        "start_ms": 30.144,
+        "duration_ms": 20.892,
+        "on_ui_thread": false
+      },
+      "Skiko:attachEGL": {
+        "start_ms": 69.935,
+        "duration_ms": 2.61,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 70.45,
+        "duration_ms": 26.706,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 70.466,
+        "duration_ms": 0.248,
+        "on_ui_thread": true
+      },
+      "ComposeNative:scene": {
+        "start_ms": 70.746,
+        "duration_ms": 24.718,
+        "on_ui_thread": true
+      },
+      "Skiko:replay": {
+        "start_ms": 97.385,
+        "duration_ms": 5.546,
+        "on_ui_thread": false
+      },
+      "Skiko:submit": {
+        "start_ms": 102.942,
+        "duration_ms": 14.587,
+        "on_ui_thread": false
+      },
+      "eglSwapBuffers": {
+        "start_ms": 117.532,
+        "duration_ms": 0.523,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 117.823,
+        "duration_ms": 0.229,
+        "on_ui_thread": false
+      }
+    },
+    "egl_and_fonts_overlap_ms": 16.864,
+    "attach_and_record_overlap_ms": 2.095
+  },
+  "launch-vulkan-1": {
+    "renderer": "vulkan",
+    "first_sections": {
+      "ComposeNative:fonts": {
+        "start_ms": 30.984,
+        "duration_ms": 17.379,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 63.907,
+        "duration_ms": 27.073,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 63.92,
+        "duration_ms": 0.223,
+        "on_ui_thread": true
+      },
+      "Skiko:initVulkan": {
+        "start_ms": 63.949,
+        "duration_ms": 14.711,
+        "on_ui_thread": false
+      },
+      "ComposeNative:scene": {
+        "start_ms": 64.17,
+        "duration_ms": 25.067,
+        "on_ui_thread": true
+      },
+      "Skiko:presentVulkan": {
+        "start_ms": 91.083,
+        "duration_ms": 50.631,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 141.237,
+        "duration_ms": 0.468,
+        "on_ui_thread": false
+      }
+    },
+    "vulkan_and_record_overlap_ms": 14.711
+  },
+  "launch-vulkan-2": {
+    "renderer": "vulkan",
+    "first_sections": {
+      "ComposeNative:fonts": {
+        "start_ms": 39.477,
+        "duration_ms": 24.736,
+        "on_ui_thread": false
+      },
+      "Skiko:initVulkan": {
+        "start_ms": 88.106,
+        "duration_ms": 14.054,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 88.714,
+        "duration_ms": 30.061,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 88.73,
+        "duration_ms": 0.278,
+        "on_ui_thread": true
+      },
+      "ComposeNative:scene": {
+        "start_ms": 89.042,
+        "duration_ms": 27.281,
+        "on_ui_thread": true
+      },
+      "Skiko:presentVulkan": {
+        "start_ms": 118.922,
+        "duration_ms": 48.957,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 167.484,
+        "duration_ms": 0.387,
+        "on_ui_thread": false
+      }
+    },
+    "vulkan_and_record_overlap_ms": 13.446
+  },
+  "launch-vulkan-3": {
+    "renderer": "vulkan",
+    "first_sections": {
+      "ComposeNative:fonts": {
+        "start_ms": 33.431,
+        "duration_ms": 16.926,
+        "on_ui_thread": false
+      },
+      "Skiko:record": {
+        "start_ms": 74.747,
+        "duration_ms": 26.172,
+        "on_ui_thread": true
+      },
+      "ComposeNative:window": {
+        "start_ms": 74.764,
+        "duration_ms": 0.28,
+        "on_ui_thread": true
+      },
+      "Skiko:initVulkan": {
+        "start_ms": 74.814,
+        "duration_ms": 24.828,
+        "on_ui_thread": false
+      },
+      "ComposeNative:scene": {
+        "start_ms": 75.144,
+        "duration_ms": 24.043,
+        "on_ui_thread": true
+      },
+      "Skiko:presentVulkan": {
+        "start_ms": 100.985,
+        "duration_ms": 46.085,
+        "on_ui_thread": false
+      },
+      "queueBuffer": {
+        "start_ms": 146.622,
+        "duration_ms": 0.439,
+        "on_ui_thread": false
+      }
+    },
+    "vulkan_and_record_overlap_ms": 24.828
+  }
+}

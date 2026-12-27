@@ -1,0 +1,6 @@
+{
+    global:
+        ANativeActivity_onCreate;
+        Nia_onCreate*;
+    local: *;
+};

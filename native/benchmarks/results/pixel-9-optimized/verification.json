@@ -1,0 +1,114 @@
+{
+  "screen_comparison": {
+    "width_px": 1080,
+    "height_px": 2160,
+    "excluded_top_px": 176,
+    "excluded_bottom_px": 88,
+    "feed": {
+      "identical_pixels": 2332800,
+      "rgba_sha256": "9724f6614a20ebeee5ac0edd0d8946075ebf5d754523235388078212a387f576"
+    },
+    "interests": {
+      "identical_pixels": 2332800,
+      "rgba_sha256": "a0cf9c819aa62f9a4f1411b89075235e08cbe416418d03aa60ebaa8ae330d63a"
+    }
+  },
+  "arm64_native_tests": {
+    "ui": {
+      "passed": 254,
+      "skipped": 0
+    },
+    "skiko": {
+      "passed": 412,
+      "skipped": 5
+    },
+    "platform": {
+      "passed": 7,
+      "skipped": 0
+    },
+    "data": {
+      "passed": 8,
+      "skipped": 0
+    }
+  },
+  "jvm_data_tests_passed": 8,
+  "apk": {
+    "baseline": {
+      "lib/arm64-v8a/libnia.so": 34250152,
+      "classes.dex": 8857
+    },
+    "optimized": {
+      "lib/arm64-v8a/libnia.so": 34313448,
+      "classes.dex": 8857
+    }
+  },
+  "additional_apks": {
+    "NowInAndroid-native-arm64-optimized-raster.apk": {
+      "sha256": "b18b5289537d17d3e6e4409a3f30d337a62344436f86ff2dc3bdb7ffeba1bcd7",
+      "bytes": 34459105,
+      "abis": [
+        "arm64-v8a"
+      ]
+    },
+    "NowInAndroid-native-optimized.apk": {
+      "sha256": "7d8425b5ee4c6ae1bb3bf8baee3b7abf75ba0664a7262f63cc2c937e7ef5710e",
+      "bytes": 144160269,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ]
+    }
+  },
+  "separate_app_traced_diagnostics": {
+    "feed": {
+      "successful_reports": 171,
+      "target_ns": 12450000,
+      "entire_trace_counts": {
+        "ComposeNative:inputBeforeFrame": 8,
+        "Skiko:record": 171,
+        "Skiko:replay": 171,
+        "Skiko:submit": 171
+      }
+    },
+    "interests": {
+      "successful_reports": 498,
+      "target_ns": 12450000,
+      "entire_trace_counts": {
+        "ComposeNative:inputBeforeFrame": 34,
+        "Skiko:record": 498,
+        "Skiko:replay": 498,
+        "Skiko:submit": 498
+      }
+    }
+  },
+  "software_smoke_test": {
+    "verified_path": "raster",
+    "gestures": 2,
+    "frames": 34
+  },
+  "app_checks": [
+    "onboarding",
+    "bookmark_and_undo",
+    "topic_follow",
+    "back_navigation",
+    "background_process_eviction",
+    "theme_and_licenses",
+    "ime_search_and_history",
+    "restart_persistence"
+  ],
+  "offline_benchmark_tests_passed": 18,
+  "rebuild_from_patched_fork": {
+    "native-arm64-optimized": {
+      "equal_entries": 39,
+      "same_signer": true,
+      "only_signing_block_differs": true
+    },
+    "jvm-control": {
+      "equal_entries": 121,
+      "same_signer": true,
+      "only_signing_block_differs": true
+    }
+  }
+}

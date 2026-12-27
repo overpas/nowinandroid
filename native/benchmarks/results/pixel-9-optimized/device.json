@@ -1,0 +1,46 @@
+{
+  "ro.build.fingerprint": "google/tokay/tokay:17/CP3A.261005.005/16271449:user/release-keys",
+  "ro.product.cpu.abi": "arm64-v8a",
+  "ro.build.version.sdk": "37",
+  "debug.hwui.renderer": "",
+  "model": "Pixel 9",
+  "soc": "Tensor G4",
+  "egl": "mali",
+  "display": "Physical size: 1080x2424\nPhysical density: 420",
+  "graphics": "Name: Mali-G715",
+  "animation_scale": "1.0",
+  "refresh_period_ns": 16666667,
+  "page_size": 4096,
+  "cpus": "0-7",
+  "packages": {
+    "control": {
+      "app": "control",
+      "package": "com.google.samples.apps.nowinandroid.jvmcontrol",
+      "apk_bytes": 1922691,
+      "sha256": "3c004073ae86d3d1d03099913e89d0977387f60fb6ce771472754fe0ed42721b"
+    },
+    "baseline": {
+      "app": "native",
+      "package": "com.google.samples.apps.nowinandroid.nativedemo",
+      "apk_bytes": 34395805,
+      "sha256": "3359697f4943aca98ee2b8adfc214b413582c3f8fac4d93fbf019f9c7fbda4bf",
+      "renderer": "looper",
+      "lib/arm64-v8a/libnia.so": "d44cc56d638eb6fbcce20d53e2e9fac63bf52e6ae12bc70db2b921d158a140f3",
+      "classes.dex": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "optimized": {
+      "app": "native",
+      "package": "com.google.samples.apps.nowinandroid.nativedemo",
+      "apk_bytes": 34459101,
+      "sha256": "08a736b54951776b95affaccec0a5df95141e4b729e87cd1a1bff8e79cd8881b",
+      "renderer": "worker",
+      "lib/arm64-v8a/libnia.so": "8831599b1e3f9aee824df807458aa9c7598fbfd9a9b0840f2a5fd4a2b6d5b04d",
+      "classes.dex": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    }
+  },
+  "rounds": {
+    "feed": 6,
+    "interests": 6,
+    "returning": 6
+  }
+}

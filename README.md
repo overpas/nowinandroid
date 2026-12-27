@@ -15,6 +15,12 @@ follows Android design and development best practices and is intended to be a us
 for developers. As a running app, it's intended to help developers keep up-to-date with the world
 of Android development by providing regular news updates.
 
+This fork includes a [Kotlin/Native port of the demo](native/README.md) using Compose Android Native.
+The [latest Pixel 9 comparison](native/benchmarks/COMPACT.md) measures the same screens on
+JVM and Kotlin/Native, including startup, scrolling, memory, APK size and optional Vulkan rendering.
+Earlier studies cover [threaded GL](native/benchmarks/PIXEL_9_OPTIMIZED.md), the original fork and
+software raster on a [Pixel 9](native/benchmarks/PIXEL_9.md) and the [ARM64 emulator](native/benchmarks/RESULTS.md).
+
 The app is currently in development. The `prodRelease` variant is [available on the Play Store](https://play.google.com/store/apps/details?id=com.google.samples.apps.nowinandroid).
 
 # Features

@@ -16,7 +16,6 @@
 
 package com.google.samples.apps.nowinandroid.core.designsystem.component
 
-import android.content.res.Configuration
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
@@ -38,6 +37,7 @@ import com.google.samples.apps.nowinandroid.core.designsystem.theme.GradientColo
 import com.google.samples.apps.nowinandroid.core.designsystem.theme.LocalBackgroundTheme
 import com.google.samples.apps.nowinandroid.core.designsystem.theme.LocalGradientColors
 import com.google.samples.apps.nowinandroid.core.designsystem.theme.NiaTheme
+import kotlin.math.PI
 import kotlin.math.tan
 
 /**
@@ -95,11 +95,7 @@ fun NiaGradientBackground(
                 .drawWithCache {
                     // Compute the start and end coordinates such that the gradients are angled 11.06
                     // degrees off the vertical axis
-                    val offset = size.height * tan(
-                        Math
-                            .toRadians(11.06)
-                            .toFloat(),
-                    )
+                    val offset = size.height * tan((11.06 * PI / 180).toFloat())
 
                     val start = Offset(size.width / 2 + offset / 2, 0f)
                     val end = Offset(size.width / 2 - offset / 2, size.height)
@@ -139,12 +135,16 @@ fun NiaGradientBackground(
     }
 }
 
+// Configuration.UI_MODE_NIGHT_* values, also used by the multiplatform @Preview API.
+private const val UI_MODE_NIGHT_NO = 0x10
+private const val UI_MODE_NIGHT_YES = 0x20
+
 /**
  * Multipreview annotation that represents light and dark themes. Add this annotation to a
  * composable to render the both themes.
  */
-@Preview(uiMode = Configuration.UI_MODE_NIGHT_NO, name = "Light theme")
-@Preview(uiMode = Configuration.UI_MODE_NIGHT_YES, name = "Dark theme")
+@Preview(uiMode = UI_MODE_NIGHT_NO, name = "Light theme")
+@Preview(uiMode = UI_MODE_NIGHT_YES, name = "Dark theme")
 annotation class ThemePreviews
 
 @ThemePreviews

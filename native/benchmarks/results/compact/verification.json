@@ -1,0 +1,158 @@
+{
+  "screen_comparison": {
+    "width_px": 1080,
+    "height_px": 2160,
+    "excluded_top_px": 176,
+    "excluded_bottom_px": 88,
+    "reference": "worker",
+    "feed": {
+      "worker": {
+        "rgba_sha256": "9724f6614a20ebeee5ac0edd0d8946075ebf5d754523235388078212a387f576",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      },
+      "compact": {
+        "rgba_sha256": "9724f6614a20ebeee5ac0edd0d8946075ebf5d754523235388078212a387f576",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      },
+      "vulkan": {
+        "rgba_sha256": "6f1580029a46d76088a7809fa5fbefc849da8f01eaebf07ad60673ed0e4c5b3e",
+        "changed_pixels": 113,
+        "max_channel_delta": 1
+      },
+      "small": {
+        "rgba_sha256": "9724f6614a20ebeee5ac0edd0d8946075ebf5d754523235388078212a387f576",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      }
+    },
+    "interests": {
+      "worker": {
+        "rgba_sha256": "a0cf9c819aa62f9a4f1411b89075235e08cbe416418d03aa60ebaa8ae330d63a",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      },
+      "compact": {
+        "rgba_sha256": "a0cf9c819aa62f9a4f1411b89075235e08cbe416418d03aa60ebaa8ae330d63a",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      },
+      "vulkan": {
+        "rgba_sha256": "a0cf9c819aa62f9a4f1411b89075235e08cbe416418d03aa60ebaa8ae330d63a",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      },
+      "small": {
+        "rgba_sha256": "a0cf9c819aa62f9a4f1411b89075235e08cbe416418d03aa60ebaa8ae330d63a",
+        "changed_pixels": 0,
+        "max_channel_delta": 0
+      }
+    }
+  },
+  "rebuild_from_patched_fork": {
+    "control": {
+      "equal_entries": 121,
+      "same_signer": true
+    },
+    "compact": {
+      "equal_entries": 39,
+      "same_signer": true
+    },
+    "small": {
+      "equal_entries": 39,
+      "same_signer": true
+    },
+    "raster": {
+      "equal_entries": 39,
+      "same_signer": true
+    },
+    "vulkan": {
+      "equal_entries": 39,
+      "same_signer": true
+    }
+  },
+  "optional_services_check": {
+    "compact": {
+      "no_services_sha256": "a6ac7ea9bc290632d01937aea0ed577065293ac71aad64d45d6205414c95ae69",
+      "no_services_apk_bytes": 27090020,
+      "savings_bytes": 57,
+      "no_services_lib_offset": 16384,
+      "compressed_dex_bytes": 8857,
+      "with_services_lib_offset": 16384
+    },
+    "vulkan": {
+      "no_services_sha256": "6aa982182435c486d38fe3d6e614c4225e2914ce36f541b896834c3f8544e055",
+      "no_services_apk_bytes": 27548332,
+      "savings_bytes": 57,
+      "no_services_lib_offset": 16384,
+      "compressed_dex_bytes": 8857,
+      "with_services_lib_offset": 16384
+    }
+  },
+  "framework": {
+    "archive": "compose-android-native-compact.zip",
+    "sha256": "f6f022c3a49465a6e6cae9ffe823a5c335d5bd42722ccd4d7ecc192a47662a58"
+  },
+  "jvm_data_tests_passed": 8,
+  "offline_benchmark_tests_passed": 32,
+  "arm64_native_tests": {
+    "ui": {
+      "passed": 254,
+      "skipped": 0
+    },
+    "data": {
+      "passed": 8,
+      "skipped": 0
+    },
+    "skiko": {
+      "passed": 414,
+      "skipped": 5,
+      "skipped_cases": [
+        "org.jetbrains.skia.BreakIteratorTests.breakIteratorSentenceFailsOnJsTest",
+        "org.jetbrains.skia.FontMgrTest.makeFromDataTest",
+        "org.jetbrains.skia.ParagraphTest.findTypefaces",
+        "org.jetbrains.skia.PathMeasureTest.pathMeasureTest",
+        "org.jetbrains.skia.ShaperTest.canShapeWithRunHandler"
+      ]
+    },
+    "platform": {
+      "passed": 10,
+      "skipped": 0
+    }
+  },
+  "smoke": {
+    "builds": [
+      "compact",
+      "vulkan",
+      "small"
+    ],
+    "tests": [
+      "onboarding",
+      "bookmarks_and_undo",
+      "topic_follow",
+      "back_navigation",
+      "background_eviction_restore",
+      "theme_and_licenses",
+      "ime_search_and_history",
+      "restart_persistence"
+    ]
+  },
+  "raster_check": {
+    "verified_path": "raster",
+    "gestures": 2,
+    "frames": 38
+  },
+  "main": {
+    "verified_scroll_traces": 64,
+    "drags": 256,
+    "timed_visits": 96,
+    "verified_vulkan_scroll_traces": 16
+  },
+  "size_options": {
+    "verified_scroll_traces": 36,
+    "drags": 144,
+    "timed_visits": 54,
+    "verified_vulkan_scroll_traces": 0
+  }
+}

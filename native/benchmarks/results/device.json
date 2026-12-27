@@ -1,0 +1,45 @@
+{
+  "ro.build.fingerprint": "google/sdk_gphone64_arm64/emu64a:16/BE4B.251210.005/14574095:user/release-keys",
+  "ro.product.cpu.abi": "arm64-v8a",
+  "ro.build.version.sdk": "36",
+  "debug.hwui.renderer": "skiagl",
+  "display": "Physical size: 1080x2400\nPhysical density: 420",
+  "graphics": "GLES: Google (Google Inc. (Google)), Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0)), OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))",
+  "animation_scale": "0",
+  "refresh_period_ns": 16666666,
+  "page_size": 4096,
+  "cpus": "0-3",
+  "packages": {
+    "stock": {
+      "package": "com.google.samples.apps.nowinandroid.demo",
+      "apk_bytes": 4634798,
+      "sha256": "2e132b367154b07156d4c4db6960d8bb4f46aedeb51c20f2bffae05fcf53ba5e"
+    },
+    "control": {
+      "package": "com.google.samples.apps.nowinandroid.jvmcontrol",
+      "apk_bytes": 1922691,
+      "sha256": "3c004073ae86d3d1d03099913e89d0977387f60fb6ce771472754fe0ed42721b"
+    },
+    "native": {
+      "package": "com.google.samples.apps.nowinandroid.nativedemo",
+      "apk_bytes": 34395805,
+      "sha256": "3359697f4943aca98ee2b8adfc214b413582c3f8fac4d93fbf019f9c7fbda4bf",
+      "lib/arm64-v8a/libnia.so": "d44cc56d638eb6fbcce20d53e2e9fac63bf52e6ae12bc70db2b921d158a140f3",
+      "classes.dex": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    },
+    "raster": {
+      "package": "com.google.samples.apps.nowinandroid.nativedemo.raster",
+      "apk_bytes": 34395809,
+      "sha256": "d446561b8dd000b3ccce6f92012262600d26565031caf405ac7ea02776b36b8a",
+      "lib/arm64-v8a/libnia.so": "d44cc56d638eb6fbcce20d53e2e9fac63bf52e6ae12bc70db2b921d158a140f3",
+      "classes.dex": "e22313f312ea4259f4ee4b8d0da0f871bb629113e3327a1a7a6c77f11ee2411e"
+    }
+  },
+  "rounds": {
+    "cold": 24,
+    "onboarding": 24,
+    "returning": 24,
+    "feed": 2,
+    "interests": 2
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "gradle": "9.7.1",
+  "nowinandroid": {
+    "repository": "overpas/nowinandroid",
+    "commit": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "assets": {
+      "topics.json": {
+        "sha256": "76aa736c40b514e127ef96dbb2767dcad5c3b586d089eaa61a110aaf4f12712e",
+        "records": 19
+      },
+      "news.json": {
+        "sha256": "fc7e6476dab80600701006e4732d43c9b4ccb9497fcc561bf220478106ba471b",
+        "records": 311
+      }
+    }
+  },
+  "stock": {
+    "task": ":app:assembleDemoBenchmarkRelease",
+    "kotlin": "2.3.0",
+    "agp": "9.3.2",
+    "androidx_compose": {
+      "ui": "1.11.0-rc01",
+      "runtime": "1.11.0-rc01",
+      "material3": "1.5.0-alpha04"
+    },
+    "macrobenchmark": {
+      "task": ":benchmarks:assembleDemoBenchmarkRelease",
+      "version": "1.5.0-alpha01",
+      "test_apk_sha256": "b5b43060b34e8ee6f4f866d96c844ede90b964ce9702d1ad528d68b4c256c5b7"
+    }
+  },
+  "control": {
+    "task": "-p native :jvmApp:assembleRelease",
+    "kotlin": "2.4.20",
+    "agp": "9.5.3",
+    "androidx_compose": {
+      "ui": "1.13.0",
+      "runtime": "1.13.0",
+      "material3": "1.5.0"
+    }
+  },
+  "native_and_raster": {
+    "task": "-p native :androidApp:assembleRelease",
+    "raster_option": "-Psoftware=true",
+    "abi": "arm64-v8a",
+    "androidServices": true,
+    "kotlin": "2.4.20",
+    "agp": "9.5.3",
+    "ndk": "29.0.14206865",
+    "maven_version": "0.0.0-android-native",
+    "compose_base_commit": "6296e8bcba1826954ce9c38076c8c540f9598dd6",
+    "skiko_base_commit": "070702e0e15adb77d8ff4ce8f8d28533ac8fc92e",
+    "compose_android_native_sha256": {
+      "MANIFEST.sha256": "872759f6acbfe64001ab43e803fdc9f2f64970510a54af234dec0148f71582c2",
+      "android-native.patch": "7b39eddb52b50f2544ac97b6fce199a74a47e3b318f3a9bcf9f86f6d0475073e",
+      "skiko-android-native.patch": "8da1d7c977d64d053f3ec0a6fa8046fb82c983593577a4a9b04880bf07c79c7d"
+    }
+  }
+}
